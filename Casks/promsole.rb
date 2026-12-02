@@ -1,6 +1,6 @@
 cask "promsole" do
-  version "0.1.12"
-  sha256 "119b6b9312ea9ae6cb2c714b988d191b6b3f6ba878dfb49afc3ecf39391c90bd"
+  version "0.1.13"
+  sha256 "8f228339b8239b3edbb23a493691aee1c55524eaf8d3ea388597387c1fde358a"
 
   url "https://github.com/roydev-dw/Promsole/releases/download/v#{version}/Promsole-#{version}-macos.zip"
   name "Promsole"
