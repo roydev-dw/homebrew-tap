@@ -1,11 +1,11 @@
 cask "promsole" do
-  version "0.1.13"
-  sha256 "8f228339b8239b3edbb23a493691aee1c55524eaf8d3ea388597387c1fde358a"
+  version "0.1.14"
+  sha256 "9d7c6563fc50c0d7ad3a24ff33e4bc3c7928ba4c06f75cce2de3de3df6f37f65"
 
-  url "https://github.com/roydev-dw/Promsole/releases/download/v#{version}/Promsole-#{version}-macos.zip"
+  url "https://github.com/roydev-dw/promsole-releases/releases/download/v#{version}/Promsole-#{version}-macos.zip"
   name "Promsole"
   desc "Terminal moderna inspirada en Warp con estilo Neovim"
-  homepage "https://github.com/roydev-dw/Promsole"
+  homepage "https://github.com/roydev-dw/promsole-releases"
 
   depends_on macos: :big_sur
 
