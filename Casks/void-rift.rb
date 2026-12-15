@@ -1,6 +1,6 @@
 cask "void-rift" do
-  version "0.2.8"
-  sha256 "2a4475c38b848df03296f199af74214a0b943166ab2019ed88447258773859ca"
+  version "0.2.9"
+  sha256 "3bbd965139984845034962c8260c7916862d7627c35355a29c96f9f6b6573be1"
 
   url "https://github.com/roydev-dw/void-rift-releases/releases/download/v#{version}/Void-#{version}-macos.zip"
   name "Void"
